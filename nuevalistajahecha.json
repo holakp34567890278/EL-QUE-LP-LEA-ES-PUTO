@@ -305,7 +305,7 @@
       "nombre": "⚽DEPORTES ESPN Y FOX SPORTS AR🇦🇷",
       "canales": [
         {
-          "name": "ESPN SUR",
+          "name": "ESPN 1",
           "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
           "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
           "type": "CLEARKEY",
@@ -449,150 +449,6 @@
           }
         },
         {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN SUR",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN 1",
-          "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN 2",
-          "url": "https://cdn-py.cvattv.com.ar/live/c6eds/ESPN2_Arg/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/ESPN2_Arg.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-2_f45bffc4bea445d1becfc4ab30fa6513.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://tonykshop.lat/license.php?keyid=65a5bfa3c7a72dde60be9b0c7406c8fc&key=0b40ae9f78a7bac3b57ecbf72d3c081e",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN 5",
-          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/ESPN4/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/ESPN4.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-5_adaebf2c8bd7440696f87e844b375975.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=24f2b3e741f0d9e9a8d516faff38bddc&key=bbd3fd02fb104e1463ac528a13f67e4a",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN 6",
-          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/FoxSports3_UY/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/FoxSports3_UY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-6_c072dcbdfd294f9c8bfe31537d979156.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=5fc7b662e69c0fbf8d39691166b1c919&key=89157cdd25df25d56f1ecccee3850888",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN 7",
-          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/FoxSports2_UY/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/FoxSports2_UY.mpd",
-          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-7_4ff4919cca464e00bc0089db9facd438.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=5fc7b662e69c0fbf8d39691166b1c919&key=89157cdd25df25d56f1ecccee3850888",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
-          "name": "ESPN PREMIUM",
-          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/Fox_Sports_Premiun_HD.mpd",
-          "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
-          "type": "CLEARKEY",
-          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=4c230dbc7f6a4bfa6ad0aa73ff792374&key=4186a7c2a15f590a9399886feaec4257",
-          "headers": {
-            "Origin": "https://portal.app.flow.com.py",
-            "Referer": "https://portal.app.flow.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-          }
-        },
-        {
           "name": "TNT SPORT",
           "url": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzA5MDM2Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2MzZWRzL0Rpc25leUNoYW5uZWxIRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOGFhOWRjZGVlNDc0MzMyNyIsInNlc3Npb25faWQiOiI0MzRiNWM5ZjFlNTNkZmEyYjA1YzZiYjc2ZmRlYzU0YS0xNzk3NTM2MjM2LTc2OSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyMjcxMDA3LS1mbG93Ojk5OTkwMDAwMjI3MTAwNzpQIiwiZGV2aWNlX2lkIjoiNDM0YjVjOWYxZTUzZGZhMmIwNWM2YmI3NmZkZWM1NGEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjU4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.B8lCYvnNGW9EOs6Un1AG2ej21pj2tek22pLlBUDCK_iXi7wRN0xWpYbSDZXhG-t1CxxU3C6o-wdmc6j3hA7Hyg==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd",
           "icono": "https://i.ibb.co/vCVx3Qyc/tnt-sports-chile-logo-png-seeklogo-400914.png",
@@ -670,6 +526,66 @@
           "icono": "https://i.ibb.co/jkTvMpKH/DTV-sports-logo-white.png",
           "type": "CLEARKEY",
           "drm_license_uri": "https://results.femon.net/?keyid=33848c262a3cc8c0eb8b34cdb9691f04&key=fd8e52ad745cec9e62263928a10f3abd",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "ESPN 2",
+          "url": "https://cdn-py.cvattv.com.ar/live/c6eds/ESPN2_Arg/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/ESPN2_Arg.mpd",
+          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-2_f45bffc4bea445d1becfc4ab30fa6513.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://tonykshop.lat/license.php?keyid=65a5bfa3c7a72dde60be9b0c7406c8fc&key=0b40ae9f78a7bac3b57ecbf72d3c081e",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "ESPN 5",
+          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/ESPN4/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/ESPN4.mpd",
+          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-5_adaebf2c8bd7440696f87e844b375975.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=24f2b3e741f0d9e9a8d516faff38bddc&key=bbd3fd02fb104e1463ac528a13f67e4a",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "ESPN 6",
+          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/FoxSports3_UY/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/FoxSports3_UY.mpd",
+          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-6_c072dcbdfd294f9c8bfe31537d979156.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=5fc7b662e69c0fbf8d39691166b1c919&key=89157cdd25df25d56f1ecccee3850888",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "ESPN 7",
+          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/FoxSports2_UY/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/FoxSports2_UY.mpd",
+          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-7_4ff4919cca464e00bc0089db9facd438.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=5fc7b662e69c0fbf8d39691166b1c919&key=89157cdd25df25d56f1ecccee3850888",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "ESPN PREMIUM",
+          "url": "https://cdn-py.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/sa_dash_full_e_7CF9BB041AD89713AD8CF4CF/Fox_Sports_Premiun_HD.mpd",
+          "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=4c230dbc7f6a4bfa6ad0aa73ff792374&key=4186a7c2a15f590a9399886feaec4257",
           "headers": {
             "Origin": "https://portal.app.flow.com.py",
             "Referer": "https://portal.app.flow.com.py/",
@@ -3658,5 +3574,5 @@
       ]
     }
   ],
-  "total_canales": 123
+  "total_canales": 116
 }
