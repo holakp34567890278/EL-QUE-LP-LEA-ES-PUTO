@@ -640,6 +640,18 @@
           }
         },
         {
+          "name": "ESPN SUR",
+          "url": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NTkzOTMwIiwic2lwIjoiMTg2LjU3LjI0Ni4yMjMiLCJwYXRoIjoiL2xpdmUvYzZlZHMvTmlja19Kci9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOTllY2E4ZmQzOWU4NGY2YSIsInNlc3Npb25faWQiOiJlZjViZDRjZDY0NzY4N2E3ZmRhNTM5ZTNlODU4NDQ5OC0xNzk3NDIxMTMwLTkwMyIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDA2OTQ3NzgxLS1mbG93Ojk5OTkwMDAwNjk0Nzc4MTpQIiwiZGV2aWNlX2lkIjoiZWY1YmQ0Y2Q2NDc2ODdhN2ZkYTUzOWUzZTg1ODQ0OTgiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.GNXz3tXgkNbDjUz6lYye6GU0s21sT_qSHMH6frD-I_EqabNN_OG_TCXe7zFLAQF_4yV9Z4sK8ivslG3wEQkHcA==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
+          "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
+          "type": "CLEARKEY",
+          "drm_license_uri": "https://mundodeportes.online/pandatv/flow/keys.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+          }
+        },
+        {
           "name": "ESPN 1",
           "url": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NTkzOTMwIiwic2lwIjoiMTg2LjU3LjI0Ni4yMjMiLCJwYXRoIjoiL2xpdmUvYzZlZHMvTmlja19Kci9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOTllY2E4ZmQzOWU4NGY2YSIsInNlc3Npb25faWQiOiJlZjViZDRjZDY0NzY4N2E3ZmRhNTM5ZTNlODU4NDQ5OC0xNzk3NDIxMTMwLTkwMyIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDA2OTQ3NzgxLS1mbG93Ojk5OTkwMDAwNjk0Nzc4MTpQIiwiZGV2aWNlX2lkIjoiZWY1YmQ0Y2Q2NDc2ODdhN2ZkYTUzOWUzZTg1ODQ0OTgiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.GNXz3tXgkNbDjUz6lYye6GU0s21sT_qSHMH6frD-I_EqabNN_OG_TCXe7zFLAQF_4yV9Z4sK8ivslG3wEQkHcA==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
           "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
@@ -3609,5 +3621,5 @@
       ]
     }
   ],
-  "total_canales": 116
+  "total_canales": 117
 }
