@@ -532,32 +532,7 @@
         {
           "name": "IMAGEN TV",
           "url": "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8",
-          "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ad26f1a3317c4e7101ad841a8442e6da.webp"
-        }
-      ]
-    },
-    {
-      "name": "🇧🇴CANALES BOLIVIANOS",
-      "samples": [
-        {
-          "name": "UNITEL",
-          "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
-          "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/4b4266bdc3b2eb45f8b04c8cfb20382a.webp"
-        },
-        {
-          "name": "RED UNO",
-          "url": "https://cdndirector.dailymotion.com/cdn/live/video/xbzwtyy.m3u8?sec=1FbgclDdilos75t7sZ3DSu5uJATkFQ1PvsstHJslsgNAt6Rp-eDGRGODFfTk0_c1bMDSFm4_5SR6XuNTiIBRAIFoma1qCXczNxaDeDYUxHZzuCB35sbvTB9rG4gUxp_B",
-          "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/0459b48efe7ac7cace50a9fb44ac4cbb.webp"
-        },
-        {
-          "name": "BTV ",
-          "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9nzqpo.m3u8?sec=VOxvxA0zcaR_p7kJd1K5Xp0A6dBJ51wsOFE4ZshVZ3nfbIGD6m_6uwT4-B4OdtDpgmC2_i1auZZ-EotXaCNytVlPLLO0XWGDZNcSg5lkk___hxZ47Pau96i_sxaLBb2H",
-          "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/631d4e01404d73d5dda1690380ae11e9.webp"
-        },
-        {
-          "name": "BTV 2",
-          "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9ny70y.m3u8?sec=MpKd2EeRp1yxpzzWsN4srrJovRjRNtXc6E6LSXyL68aZzDhcQEy9nSs5tEIPyaDK731lNObpfTNUxFxmYa5RsiFrRhJmFUxYUe5O6U4-dVTORB2BVE8yj5lB4nRiCiX8",
-          "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/4220fb43cbd390c1ccd48ff7a6518dac.webp"
+          "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDfDwTInPhSKVBnLVqqpdePcSIys31pfd4zsmQNILqRA&s"
         }
       ]
     },
